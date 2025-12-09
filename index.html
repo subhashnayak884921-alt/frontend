@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Mehndi Website Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AI Mehndi Website & Image Generator</h1>
+
+<div class="box">
+    <h2>Generate Website</h2>
+    <input id="zipname" placeholder="website-name">
+    <textarea id="websitePrompt" rows="4" placeholder="Describe website"></textarea>
+    <button onclick="generateWebsite()">Generate ZIP</button>
+</div>
+
+<div class="box">
+    <h2>Generate Image</h2>
+    <input id="imagePrompt" placeholder="Image prompt">
+    <input type="file" id="photo">
+    <button onclick="generateImage()">Generate Image</button>
+    <img id="outputImg" width="250" style="margin-top:10px;">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
